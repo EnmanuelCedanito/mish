@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Una pregunta para Mishel ❤️</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<audio id="music" src="musica.mp3" loop></audio>
+
+<div class="container">
+
+<!-- INTRO -->
+<section id="intro" class="active">
+    <h1>Tengo algo que preguntarte...</h1>
+    <button onclick="startExperience()">Comenzar</button>
+</section>
+
+<!-- QUIZ -->
+<section id="quiz">
+    <h2 id="question"></h2>
+    <div id="answers"></div>
+</section>
+
+
+<!-- RULETA -->
+<section id="wheelSection">
+  <h2 class="wheelQuestion">
+    Entonces… después de 3 amarres, ¿te animarías a casarte conmigo? 😏
+  </h2>
+
+  <div class="wheelWrap">
+    <div class="pointer"></div>
+    <canvas id="wheel" width="300" height="300"></canvas>
+  </div>
+
+  <button id="spinBtnWheel" onclick="spinWheel()">Girar</button>
+</section>
+
+<!-- FINAL -->
+<section id="final">
+    <h1>Mishel…</h1>
+    <h2>¿Quieres ser mi novia? ❤️</h2>
+
+    <button onclick="showPhoto()">Sí</button>
+    <button onclick="showPhoto()">Sí (obvio)</button>
+</section>
+
+<!-- FOTO -->
+<section id="photoSection">
+    <h2>Nuestra primera foto siendo novios ❤️</h2>
+    <img src="foto.jpg" class="photo">
+</section>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
